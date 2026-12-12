@@ -1,0 +1,165 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-alabaster: #f4f1ea;
+  --ink-espresso: #1c1917;
+  --ink-stone: #57534e;
+  --accent-terracotta: #b45338;
+  --accent-sage: #2f6f5e;
+}
+
+html,
+body {
+  background-color: var(--bg-alabaster);
+  color: var(--ink-espresso);
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Warm Architectural Pearl & Sandstone Glass Canvas (No Neon, No Navy) */
+.aurora-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 12% 14%, rgba(217, 178, 150, 0.34) 0%, transparent 45%),
+    radial-gradient(circle at 88% 16%, rgba(186, 208, 198, 0.35) 0%, transparent 42%),
+    radial-gradient(circle at 78% 84%, rgba(226, 200, 186, 0.32) 0%, transparent 46%),
+    radial-gradient(circle at 18% 82%, rgba(212, 206, 195, 0.35) 0%, transparent 42%),
+    linear-gradient(180deg, #f7f5f0 0%, #efebe2 100%);
+}
+
+.aurora-grid {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, rgba(28, 25, 23, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(28, 25, 23, 0.035) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse at 50% 35%, black 35%, transparent 88%);
+}
+
+@layer components {
+  .glass-panel {
+    background: linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.78) 0%,
+      rgba(255, 255, 255, 0.58) 100%
+    );
+    backdrop-filter: blur(24px) saturate(145%);
+    -webkit-backdrop-filter: blur(24px) saturate(145%);
+    border: 1px solid rgba(28, 25, 23, 0.09);
+    box-shadow:
+      0 14px 36px -14px rgba(28, 25, 23, 0.1),
+      inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  }
+
+  .glass-card {
+    background: linear-gradient(
+      155deg,
+      rgba(255, 255, 255, 0.72) 0%,
+      rgba(255, 255, 255, 0.5) 100%
+    );
+    backdrop-filter: blur(18px) saturate(135%);
+    -webkit-backdrop-filter: blur(18px) saturate(135%);
+    border: 1px solid rgba(28, 25, 23, 0.085);
+    box-shadow:
+      0 8px 24px -10px rgba(28, 25, 23, 0.08),
+      inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    transition: transform 200ms ease, border-color 200ms ease, box-shadow 200ms ease, background 200ms ease;
+  }
+
+  .glass-card:hover {
+    background: linear-gradient(
+      155deg,
+      rgba(255, 255, 255, 0.9) 0%,
+      rgba(255, 255, 255, 0.72) 100%
+    );
+    border-color: rgba(180, 83, 56, 0.28);
+    box-shadow:
+      0 16px 34px -12px rgba(28, 25, 23, 0.13),
+      inset 0 1px 0 rgba(255, 255, 255, 1);
+  }
+
+  .glass-input {
+    background: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(28, 25, 23, 0.14);
+    color: #1c1917;
+    box-shadow: inset 0 1px 2px rgba(28, 25, 23, 0.04);
+    transition: border-color 180ms ease, box-shadow 180ms ease, background 180ms ease;
+  }
+
+  .glass-input::placeholder {
+    color: #78716c;
+  }
+
+  .glass-input:focus {
+    outline: none;
+    background: rgba(255, 255, 255, 0.96);
+    border-color: #b45338;
+    box-shadow:
+      0 0 0 3px rgba(180, 83, 56, 0.15),
+      inset 0 1px 2px rgba(28, 25, 23, 0.03);
+  }
+
+  .glass-btn-primary {
+    background: linear-gradient(135deg, #b45338 0%, #8f3d27 100%);
+    border: 1px solid rgba(120, 46, 26, 0.45);
+    color: #ffffff;
+    box-shadow:
+      0 8px 20px -6px rgba(180, 83, 56, 0.42),
+      inset 0 1px 0 rgba(255, 255, 255, 0.28);
+    transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
+  }
+
+  .glass-btn-primary:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.06);
+    box-shadow:
+      0 12px 26px -6px rgba(180, 83, 56, 0.5),
+      inset 0 1px 0 rgba(255, 255, 255, 0.36);
+  }
+
+  .glass-btn-secondary {
+    background: rgba(255, 255, 255, 0.68);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(28, 25, 23, 0.12);
+    color: #292524;
+    box-shadow:
+      0 2px 8px -2px rgba(28, 25, 23, 0.06),
+      inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    transition: background 180ms ease, border-color 180ms ease;
+  }
+
+  .glass-btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.92);
+    border-color: rgba(28, 25, 23, 0.24);
+  }
+}
+
+/* Custom warm editorial scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(28, 25, 23, 0.03);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(28, 25, 23, 0.18);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(180, 83, 56, 0.5);
+}
