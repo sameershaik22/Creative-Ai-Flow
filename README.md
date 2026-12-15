@@ -1,5 +1,7 @@
 # CreativeFlow AI — Creative Campaign Operating System
 
+[![CI](https://github.com/sameershaik22/Creative-Ai-Flow/actions/workflows/ci.yml/badge.svg)](https://github.com/sameershaik22/Creative-Ai-Flow/actions/workflows/ci.yml)
+
 > **From brand research to creative strategy, content production, campaign calendar, and human approval — one glassmorphic intelligent workspace for modern marketing agencies.**
 
 Built with **Next.js (TypeScript)** · **Tailwind CSS** · **FastAPI** · **SQLAlchemy (SQLite / Neon PostgreSQL)** · **Gemini API** · **Tavily Search**.
